@@ -1,0 +1,12 @@
+# Compiled binaries
+*.bin
+*.out
+*.exe
+*.o
+a.out
+
+# Competitive Programming Helper
+.cph/
+
+# macOS
+.DS_Store
