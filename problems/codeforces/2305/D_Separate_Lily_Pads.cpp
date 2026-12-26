@@ -24,7 +24,7 @@ void solve(){
         }
         while(S.count(a)){
             ans++;
-            a+=1<<__builtin_ctzll(a);
+            a+=1ll<<__builtin_ctzll(a);
             if(__builtin_popcountll(a)==1){
                 v[__builtin_ctzll(a)]++;
                 break;
